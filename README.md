@@ -1,4 +1,4 @@
-# Calculo de salario de un Empleado
+# Calculo de salario de n Empleados
 
 Calcular el salario de un empleado teniendo en cuenta que:
 - Función para calcular salario Bruto
